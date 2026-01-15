@@ -1,0 +1,5 @@
+build/
+skills.json
+skills.hpp
+
+!src/skills.hpp
